@@ -1,3 +1,43 @@
-node_modules
 
-.next
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+atlas-credentials.env
+wreeo_backend.pem
+
+# Uploads - ignore everything except branding
+uploads/*
+!uploads/branding/
+!uploads/branding/**
+
+# OS files
+.DS_Store
+.AppleDouble
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# Archives and backups
+*.zip
+*.bak
+*.old
+
+# IDE
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
